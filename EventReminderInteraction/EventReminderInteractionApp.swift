@@ -12,6 +12,7 @@ struct EventReminderInteractionApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .foregroundStyle(Color.primaryText)
         }
     }
 }

@@ -9,7 +9,26 @@ import SwiftUI
 
 struct CardHeader: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        HStack {
+            VStack(alignment: .leading, ) {
+                Text("Pay Bills")
+                    .font(.title3.bold())
+                Text("August 17, 2025")
+                    .fontWeight(.semibold)
+                    .foregroundStyle(Color.secondary)
+                
+            }
+            Spacer()
+            Image(systemName: "pencil")
+                .font(.title2)
+                .fontWeight(.black)
+                .foregroundStyle(.secondaryText)
+                .padding(10)
+                .overlay(
+                    RoundedRectangle(cornerRadius: 16)
+                        .stroke(.gray)
+                )
+        }
     }
 }
 
